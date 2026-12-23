@@ -93,7 +93,7 @@ class Utils
      */
     public static function cryptMethod(): string
     {
-        return is_string(My::settings()->get('crypt')) ? My::settings()->get('crypt') : '';
+        return My::settings()->getStr('crypt', false) ?: 'crypt_sha512';
     }
 
     /**

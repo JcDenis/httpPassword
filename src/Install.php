@@ -35,7 +35,7 @@ class Install
             // Set settings
             $s = My::settings();
             $s->put('active', false, 'boolean', 'Enable plugin', false, false);
-            $s->put('crypt', 'crypt_md5', 'string', 'Crypt algorithm', false, false);
+            $s->put('crypt', 'crypt_sha512', 'string', 'Crypt algorithm', false, false);
             $s->put('message', 'Private space', 'String', 'Personalized message on Authentication popup', false, false);
 
             return true;
