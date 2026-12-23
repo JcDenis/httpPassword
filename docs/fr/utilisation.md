@@ -54,13 +54,13 @@ Choisissez la section « Réglages ».
 
 ![Les réglages de la protection](img/reglages.png)
 
-* **Algorithme de cryptage** : la façon dont les mots de passe sont rangés dans le fichier. « Crypt MD5 » est choisi par défaut. « Crypt SHA256 » et « Crypt SHA512 » conviennent aussi.
+* **Algorithme de cryptage** : la façon dont les mots de passe sont rangés dans le fichier. « Crypt SHA512 » est choisi par défaut et convient dans la plupart des cas. « Crypt Blowfish » est aussi solide, mais plus lent : le mot de passe est vérifié à chaque page.
 * **Message d'authentification** : le texte écrit dans la fenêtre de connexion du navigateur. Par défaut : « Private space ».
 
-Évitez deux choix de la liste :
+Évitez ces choix de la liste :
 
-* « pas de cryptage » : les mots de passe sont écrits tels quels dans le fichier, et les visiteurs ne peuvent pas se connecter ;
-* « Crypt Blowfish » : le mot de passe enregistré est inutilisable, et les visiteurs ne peuvent pas se connecter.
+* « pas de cryptage » : les mots de passe sont écrits en clair dans le fichier ;
+* « Crypt MD5 » et les deux choix DES : trop faibles aujourd'hui. « Crypt MD5 » était le choix par défaut avant la version 1.10, et un blog déjà installé garde son réglage : changez-le si besoin.
 
 Si vous changez l'algorithme, saisissez à nouveau le mot de passe de chaque utilisateur, pour qu'il soit enregistré avec le nouvel algorithme.
 
@@ -83,7 +83,7 @@ Choisissez la section « Utilisateurs autorisés ».
 Cliquez sur « Modifier le mot de passe ».
 La page affiche « Logins mis à jour. ».
 
-Ne cliquez pas sur le bouton avec le champ vide : le mot de passe de l'utilisateur serait effacé, et il ne pourrait plus se connecter.
+Si le champ est vide, le mot de passe ne change pas.
 
 ## Supprimer un utilisateur
 
