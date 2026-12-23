@@ -1,3 +1,8 @@
+httpPassword 1.10 - 2026.12.23
+===========================================================
+* [security] Use SHA512 instead of MD5 as default algorithm, settings of existing blogs are kept (#3)
+* [docs] Update user guide and help: algorithms, empty password (#2)
+
 httpPassword 1.9 - 2026.11.14
 ===========================================================
 * [fix] Login failed with no encryption, Blowfish or extended DES, and history kept only one login
